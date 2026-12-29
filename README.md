@@ -16,5 +16,3 @@ enter `github:happyclayton/silverbullet-libraries/REPO.md` as the URI.
 
 - [GitHub](https://github.com/silverbulletmd/silverbullet)
 - [Community](https://community.silverbullet.md)
-- [🔌 TreeView](https://github.com/joekrill/silverbullet-treeview)
-- [📚 Journal Calendar](https://github.com/zeus-web/Silverbullet_Libraries)
