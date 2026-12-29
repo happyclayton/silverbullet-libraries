@@ -1,62 +1,65 @@
 ---
 name: Library/happyclayton/silverbullet-namegen/NameGen.md
 tags: meta/library
-requires: ../Data/books.md
-requires: ../Data/inns.md
-requires: ../Data/potions.md
-requires: ../Data/towns.md
-requires: ../Data/Creatures/aasimar female.md
-requires: ../Data/Creatures/aasimar male.md
-requires: ../Data/Creatures/catfolk female.md
-requires: ../Data/Creatures/catfolk male.md
-requires: ../Data/Creatures/dragon female.md
-requires: ../Data/Creatures/dragon male.md
-requires: ../Data/Creatures/drow female.md
-requires: ../Data/Creatures/drow male.md
-requires: ../Data/Creatures/dwarf female.md
-requires: ../Data/Creatures/dwarf male.md
-requires: ../Data/Creatures/dwarf surname.md
-requires: ../Data/Creatures/elf female.md
-requires: ../Data/Creatures/elf male.md
-requires: ../Data/Creatures/fetchling female.md
-requires: ../Data/Creatures/fetchling male.md
-requires: ../Data/Creatures/giant female.md
-requires: ../Data/Creatures/giant male.md
-requires: ../Data/Creatures/gnome female.md
-requires: ../Data/Creatures/gnome male.md
-requires: ../Data/Creatures/gnome surname.md
-requires: ../Data/Creatures/goblin female.md
-requires: ../Data/Creatures/goblin male.md
-requires: ../Data/Creatures/half-demon female.md
-requires: ../Data/Creatures/half-demon male.md
-requires: ../Data/Creatures/halfling female.md
-requires: ../Data/Creatures/halfling male.md
-requires: ../Data/Creatures/halfling surname.md
-requires: ../Data/Creatures/hobgoblin female.md
-requires: ../Data/Creatures/hobgoblin male.md
-requires: ../Data/Creatures/human female.md
-requires: ../Data/Creatures/human male.md
-requires: ../Data/Creatures/human surname.md
-requires: ../Data/Creatures/ifrit female.md
-requires: ../Data/Creatures/ifrit male.md
-requires: ../Data/Creatures/infernal.md
-requires: ../Data/Creatures/kobold female.md
-requires: ../Data/Creatures/kobold male.md
-requires: ../Data/Creatures/ogre female.md
-requires: ../Data/Creatures/ogre male.md
-requires: ../Data/Creatures/orc female.md
-requires: ../Data/Creatures/orc male.md
-requires: ../Data/Creatures/orc surname.md
-requires: ../Data/Creatures/oread female.md
-requires: ../Data/Creatures/oread male.md
-requires: ../Data/Creatures/ratfolk female.md
-requires: ../Data/Creatures/ratfolk male.md
-requires: ../Data/Creatures/sprite female.md
-requires: ../Data/Creatures/sprite male.md
-requires: ../Data/Creatures/sylph female.md
-requires: ../Data/Creatures/sylph male.md
-requires: ../Data/Creatures/tengu female.md
-requires: ../Data/Creatures/tengu male.md
+requires: 
+  - ../Data/books.md
+  - ../Data/inns.md
+  - ../Data/books.md
+  - ../Data/inns.md
+  - ../Data/potions.md
+  - ../Data/towns.md
+  - ../Data/Creatures/aasimar female.md
+  - ../Data/Creatures/aasimar male.md
+  - ../Data/Creatures/catfolk female.md
+  - ../Data/Creatures/catfolk male.md
+  - ../Data/Creatures/dragon female.md
+  - ../Data/Creatures/dragon male.md
+  - ../Data/Creatures/drow female.md
+  - ../Data/Creatures/drow male.md
+  - ../Data/Creatures/dwarf female.md
+  - ../Data/Creatures/dwarf male.md
+  - ../Data/Creatures/dwarf surname.md
+  - ../Data/Creatures/elf female.md
+  - ../Data/Creatures/elf male.md
+  - ../Data/Creatures/fetchling female.md
+  - ../Data/Creatures/fetchling male.md
+  - ../Data/Creatures/giant female.md
+  - ../Data/Creatures/giant male.md
+  - ../Data/Creatures/gnome female.md
+  - ../Data/Creatures/gnome male.md
+  - ../Data/Creatures/gnome surname.md
+  - ../Data/Creatures/goblin female.md
+  - ../Data/Creatures/goblin male.md
+  - ../Data/Creatures/half-demon female.md
+  - ../Data/Creatures/half-demon male.md
+  - ../Data/Creatures/halfling female.md
+  - ../Data/Creatures/halfling male.md
+  - ../Data/Creatures/halfling surname.md
+  - ../Data/Creatures/hobgoblin female.md
+  - ../Data/Creatures/hobgoblin male.md
+  - ../Data/Creatures/human female.md
+  - ../Data/Creatures/human male.md
+  - ../Data/Creatures/human surname.md
+  - ../Data/Creatures/ifrit female.md
+  - ../Data/Creatures/ifrit male.md
+  - ../Data/Creatures/infernal.md
+  - ../Data/Creatures/kobold female.md
+  - ../Data/Creatures/kobold male.md
+  - ../Data/Creatures/ogre female.md
+  - ../Data/Creatures/ogre male.md
+  - ../Data/Creatures/orc female.md
+  - ../Data/Creatures/orc male.md
+  - ../Data/Creatures/orc surname.md
+  - ../Data/Creatures/oread female.md
+  - ../Data/Creatures/oread male.md
+  - ../Data/Creatures/ratfolk female.md
+  - ../Data/Creatures/ratfolk male.md
+  - ../Data/Creatures/sprite female.md
+  - ../Data/Creatures/sprite male.md
+  - ../Data/Creatures/sylph female.md
+  - ../Data/Creatures/sylph male.md
+  - ../Data/Creatures/tengu female.md
+  - ../Data/Creatures/tengu male.md
 ---
 A fantasy name generator which inserts a randomly generated name of a selected ancestry and gender (e.g. dwarf female, elf male). Ideal for GMs using Silverbullet to make notes at the table, or during prep.
 
