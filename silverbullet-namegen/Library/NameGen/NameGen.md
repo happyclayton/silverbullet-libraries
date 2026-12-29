@@ -4,8 +4,6 @@ tags: meta/library
 requires: 
   - ../Data/books.md
   - ../Data/inns.md
-  - ../Data/books.md
-  - ../Data/inns.md
   - ../Data/potions.md
   - ../Data/towns.md
   - ../Data/Creatures/aasimar female.md
