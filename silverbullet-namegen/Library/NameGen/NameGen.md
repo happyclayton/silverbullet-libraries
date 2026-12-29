@@ -1,7 +1,7 @@
 ---
 name: Library/happyclayton/silverbullet-namegen/NameGen.md
 tags: meta/library
-requires: 
+files: 
   - ../Data/books.md
   - ../Data/inns.md
   - ../Data/potions.md
