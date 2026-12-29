@@ -10,9 +10,4 @@ enter `github:happyclayton/silverbullet-libraries/REPO.md` as the URI.
 
 ### Functions & Commands
 
-**Fantasy Name Generator
-
-## Other awesome SilverBullet things:
-
-- [GitHub](https://github.com/silverbulletmd/silverbullet)
-- [Community](https://community.silverbullet.md)
+**Fantasy Name Generator** Quickly generates a fantasy name by ancestry and gender. Ideal for busy GMs using Silverbullet in session.
