@@ -1,5 +1,5 @@
 ---
-name: Library/happyclayton/NameGen.md
+name: Library/happyclayton/NameGen
 tags: meta/library
 ---
 A fantasy name generator - ideal for use by RPG GMs using Silverbullet live for their notes.
