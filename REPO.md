@@ -2,7 +2,7 @@
 tags: meta/repository
 ---
 
-```
+```#meta/library/remote
 name: Fantasy Name Generator
 author: gh/happyclayton
 description: Insert a randomly generated fantasy name, selecting the ancestry and gender (e.g. dwarf female, elf male).
